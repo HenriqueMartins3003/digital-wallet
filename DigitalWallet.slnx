@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Wallet.Api/Wallet.Api.csproj" />
+    <Project Path="src/Wallet.Application/Wallet.Application.csproj" />
+    <Project Path="src/Wallet.Domain/Wallet.Domain.csproj" />
+    <Project Path="src/Wallet.Infrastructure/Wallet.Infrastructure.csproj" />
+    <Project Path="src/Wallet.OutboxPublisher/Wallet.OutboxPublisher.csproj" />
+    <Project Path="src/Wallet.StatementProjector/Wallet.StatementProjector.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Wallet.IntegrationTests/Wallet.IntegrationTests.csproj" />
+    <Project Path="tests/Wallet.UnitTests/Wallet.UnitTests.csproj" />
+  </Folder>
+</Solution>
